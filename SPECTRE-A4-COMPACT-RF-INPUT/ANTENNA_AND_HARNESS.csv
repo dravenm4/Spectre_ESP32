@@ -1,0 +1,10 @@
+path,ref,connector,frequency,external_interface,notes
+LORA_1,U1,U.FL/IPEX module,902-928 MHz,U.FL to SMA bulkhead,Independent RF path; strain relieve
+LORA_2,U2,U.FL/IPEX module,902-928 MHz,U.FL to SMA bulkhead,Independent RF path; strain relieve
+LORA_3,U4,U.FL/IPEX module,902-928 MHz,U.FL to SMA bulkhead,Independent RF path; strain relieve
+NRF_24,U5,U.FL/IPEX module,2.4 GHz,U.FL to SMA bulkhead,Avoid nRF high power variant to retain lower supply peak
+CC433,U6,U.FL/IPEX module,433 MHz,U.FL to SMA bulkhead,433 MHz matching/antenna
+CC915,U7,U.FL/IPEX module,915 MHz,U.FL to SMA bulkhead,915 MHz matching/antenna
+GNSS,U8,PCB U.FL,GNSS L1,U.FL to SMA bulkhead,External active antenna requires qualified bias/ESD design
+NFC_13_56,U10,"PCB U.FL, tuned network",13.56 MHz,"Matched/tuned NFC loop, NOT generic SMA whip",U.FL connector family and matching must be chosen with loop
+LF_125K,U11,PicoBlade 2pin coil,125 kHz,"Tuned wire/ferrite LF coil, NOT SMA",Coil inductance and lead parasitics must be known

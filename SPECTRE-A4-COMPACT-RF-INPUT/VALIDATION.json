@@ -1,0 +1,29 @@
+{
+  "hardware_refs": {
+    "U1,U2,U4": "Ebyte E22-900M22S",
+    "U5": "Ebyte E01-ML01SP4",
+    "U6": "Ebyte E07-400M10S",
+    "U7": "Ebyte E07-900M10S",
+    "U8": "u-blox MAX-M10S",
+    "U9": "Raspberry Pi RP2040",
+    "U10": "NXP PN532",
+    "U11": "EM Microelectronic EM4095",
+    "J1": "Samtec SSW-120-01-G-D or verified mating part",
+    "J2,J3,J4": "Molex PicoBlade 53047 series"
+  },
+  "rp2040_assigned_gpio_count": 24,
+  "rp2040_unused_gpio": [
+    "GP20",
+    "GP21",
+    "GP26",
+    "GP27",
+    "GP28",
+    "GP29"
+  ],
+  "source_files": {
+    "ANTENNA_AND_HARNESS.csv": "f922841c511573cad426caf7915913b6008afa346a499a22bce578315b3922c2",
+    "COMPONENT_SELECTION.csv": "2b2a0f024b2984a550f8837adb68eb0b430a954f520449a3ad218dfd92d3a0d3",
+    "PIN_NETPLAN.csv": "49ed73437dea8a0bd1ffa3d5b15a0ad65b097e6c97ec46a8c03598a761464e92"
+  },
+  "release_status": "NOT QUILTER READY - selection + netplan only"
+}
