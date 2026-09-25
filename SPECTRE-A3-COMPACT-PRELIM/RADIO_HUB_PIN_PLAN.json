@@ -1,0 +1,12 @@
+{
+  "status":"PROVISIONAL PIN PLAN - not a finished circuit",
+  "controller":"RP2040 bare IC on A3 RF mezzanine",
+  "host_link":{"interface":"UART0","P4_base_connector":"J3 PicoBlade 6-pin, signal only","P4_TX_j3_3":"RP2040 UART0_RX GP1","P4_RX_j3_4":"RP2040 UART0_TX GP0","GND":"J3 pins 1 and 6"},
+  "SPI0":{"SCK":"GP2","TX_MOSI":"GP3","RX_MISO":"GP4","selects":{"SX1262_3":"GP5","CC1101_433":"GP6","CC1101_915":"GP7","nRF24":"GP8"}},
+  "events":{"nRF24_CE":"GP9","SX1262_DIO1":"GP10","SX1262_BUSY":"GP11","SX1262_RESET":"GP12","nRF24_IRQ":"GP13","CC1101_433_GDO0":"GP14","CC1101_915_GDO0":"GP15"},
+  "C5_link":{"C5_EN":"GP16","UART1_TX":"GP20 -> C5_RX (exact C5 pins TBD)","UART1_RX":"GP21 <- C5_TX (exact C5 pins TBD)","bootstraps":"Must follow official C5-MINI-1U-N8R2 datasheet"},
+  "NFC":{"IRQ_if_needed":"GP17","I2C1_SDA":"GP18","I2C1_SCL":"GP19","antenna":"Externally routed tuned 13.56MHz loop; controller part TBD"},
+  "LF_125kHz":{"PIO_serial_RX":"GP22","input_voltage":"3.3V only; level translation needed for 5V-output reader"},
+  "power":{"main_rail":"independent 3V3 buck from fused 5V with verified current sizing and power sequencing","host_3v3_AUX":"DO NOT CONNECT","battery_pack":"not in this PCB release"},
+  "notes":["Dedicated RF matching, filtering and transmit/receive controls not yet engineered", "UART-throughput, radio coexistence and event latency require bench validation", "Transmit functions require separate regulatory and antenna design review"]
+}

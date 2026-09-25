@@ -1,0 +1,19 @@
+{
+  "size_mm": [
+    102,
+    128
+  ],
+  "old_size_mm": [
+    212,
+    128
+  ],
+  "surface_area_reduction_percent": 51.9,
+  "electrical_geometry_unchanged": true,
+  "original_components": 40,
+  "a3_components": 39,
+  "netlist_unchanged": true,
+  "tracks": 680,
+  "vias": 73,
+  "drilled_3mm_support_holes": 7,
+  "manufacturing_status": "NOT FAB READY: regenerated clearance checks and physical fit verification required"
+}

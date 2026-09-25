@@ -1,0 +1,173 @@
+{
+  "board_mm": [
+    88,
+    62
+  ],
+  "modules": [
+    {
+      "ref": "U4",
+      "name": "LoRa 3 - E22-900M22S",
+      "mpn": "E22-900M22S",
+      "center": [
+        15,
+        16
+      ],
+      "wh": [
+        14,
+        20
+      ],
+      "kind": "existing-A2-footprint",
+      "note": "A2 Ebyte footprint copied but delivered module revision still to verify"
+    },
+    {
+      "ref": "U5",
+      "name": "ESP32-C5-MINI-1U",
+      "mpn": "ESP32-C5-MINI-1U-N8R2",
+      "center": [
+        36,
+        14.5
+      ],
+      "wh": [
+        15.4,
+        15.4
+      ],
+      "kind": "envelope-only",
+      "note": "Replace prior 32x85 development board with external-antenna SMD module; use W.FL/MHF IV, not U.FL"
+    },
+    {
+      "ref": "U6",
+      "name": "nRF24L01+ RF stage",
+      "mpn": "TBD nRF24L01+ module or RF reference circuit",
+      "center": [
+        60,
+        14
+      ],
+      "wh": [
+        17,
+        21
+      ],
+      "kind": "unqualified-envelope",
+      "note": "Bare nRF24+ needs RF front end matching/qualified coax; no source breakout chosen"
+    },
+    {
+      "ref": "U7",
+      "name": "CC1101 433 MHz",
+      "mpn": "CC1101RGPR plus 433 MHz reference matching",
+      "center": [
+        14.5,
+        40
+      ],
+      "wh": [
+        19,
+        18
+      ],
+      "kind": "RF-stage-envelope",
+      "note": "TI IC 4x4mm but full matching network needs dedicated 433 MHz layout"
+    },
+    {
+      "ref": "U8",
+      "name": "CC1101 915 MHz",
+      "mpn": "CC1101RGPR plus 915 MHz reference matching",
+      "center": [
+        36.5,
+        40
+      ],
+      "wh": [
+        19,
+        18
+      ],
+      "kind": "RF-stage-envelope",
+      "note": "915 MHz RF stage separate from 433 MHz. Each antenna external"
+    },
+    {
+      "ref": "U9",
+      "name": "RP2040 radio hub",
+      "mpn": "RP2040 plus QSPI flash and crystal",
+      "center": [
+        58.5,
+        40
+      ],
+      "wh": [
+        18,
+        18
+      ],
+      "kind": "unqualified-envelope",
+      "note": "Serial host interface to P4 and local SPI for third E22/CC1101/nRF24"
+    },
+    {
+      "ref": "U10",
+      "name": "HF NFC controller",
+      "mpn": "PN532 or other exact controller TBD",
+      "center": [
+        77.5,
+        39
+      ],
+      "wh": [
+        15,
+        18
+      ],
+      "kind": "unqualified-envelope",
+      "note": "Offboard 13.56 MHz loop; coil/tuning must be verified after selection"
+    }
+  ],
+  "connectors": [
+    {
+      "ref": "J5",
+      "name": "P4 UART",
+      "pinout": [
+        "GND",
+        "P4_TX",
+        "P4_RX",
+        "GND"
+      ],
+      "x": 7,
+      "w": 13
+    },
+    {
+      "ref": "J6",
+      "name": "5V IN",
+      "pinout": [
+        "5V_HOST",
+        "GND"
+      ],
+      "x": 23,
+      "w": 11
+    },
+    {
+      "ref": "J7",
+      "name": "LF 125K",
+      "pinout": [
+        "GND",
+        "5V_SW",
+        "LF_UART",
+        "NC"
+      ],
+      "x": 38,
+      "w": 13
+    },
+    {
+      "ref": "J8",
+      "name": "HF LOOP",
+      "pinout": [
+        "COIL_A",
+        "COIL_B"
+      ],
+      "x": 54,
+      "w": 12
+    },
+    {
+      "ref": "J9",
+      "name": "SERVICE",
+      "pinout": [
+        "GND",
+        "SWDIO",
+        "SWCLK",
+        "3V3"
+      ],
+      "x": 70,
+      "w": 13
+    }
+  ],
+  "layer_count": 4,
+  "PCB_status": "mechanical study: only U4 has real pads; all other devices are unqualified envelopes"
+}
