@@ -1,0 +1,768 @@
+{
+  "board_mm": [
+    212,
+    128
+  ],
+  "origin_mm": [
+    20,
+    20
+  ],
+  "components": [
+    {
+      "ref": "J1",
+      "value": "P4 GPIO - SOCKET ON BOTTOM",
+      "footprint": "Spectre:P4_P6_Mating_2x20_Bottom",
+      "x": 13.37,
+      "y": 67.27,
+      "angle": 0,
+      "pins": {
+        "1": "5V_HOST",
+        "3": "5V_HOST",
+        "5": "GND",
+        "10": "GND",
+        "13": "GND",
+        "19": "GND",
+        "26": "GND",
+        "29": "GND",
+        "33": "GND",
+        "40": "GND",
+        "14": "SPI_CLK_P4",
+        "12": "SPI_MOSI_P4",
+        "11": "SPI_MISO",
+        "8": "R1_NSS",
+        "17": "R1_IRQ",
+        "15": "R1_BUSY",
+        "16": "R1_RST",
+        "32": "R2_NSS",
+        "37": "R2_IRQ",
+        "25": "R2_BUSY",
+        "30": "R2_RST",
+        "35": "GNSS_TX_P4",
+        "38": "GNSS_RX_P4",
+        "34": "GNSS_PPS",
+        "22": "EXP_RX_P4",
+        "20": "EXP_TX_P4",
+        "24": "EXP_SDA",
+        "21": "EXP_SCL"
+      },
+      "mpn": "SSW-120-01-G-D",
+      "dnp": false,
+      "notes": "Mating header exact orderable height still needs stack check; do not substitute RPi numbering"
+    },
+    {
+      "ref": "U1",
+      "value": "E22-900M22S",
+      "footprint": "Spectre:E22_900M22S_2026",
+      "x": 18,
+      "y": 18,
+      "angle": 0,
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "5": "GND",
+        "10": "GND",
+        "11": "GND",
+        "12": "GND",
+        "20": "GND",
+        "22": "GND",
+        "6": "R1_RXEN",
+        "7": "GND",
+        "9": "3V3_R1",
+        "13": "R1_IRQ",
+        "14": "R1_BUSY",
+        "15": "R1_RST",
+        "16": "SPI_MISO",
+        "17": "SPI_MOSI",
+        "18": "SPI_CLK",
+        "19": "R1_NSS"
+      },
+      "mpn": "E22-900M22S",
+      "dnp": false,
+      "notes": "Pad21 ANT unconnected on carrier; use module coax; pad8 DIO2 unused"
+    },
+    {
+      "ref": "U2",
+      "value": "E22-900M22S",
+      "footprint": "Spectre:E22_900M22S_2026",
+      "x": 48,
+      "y": 18,
+      "angle": 0,
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "5": "GND",
+        "10": "GND",
+        "11": "GND",
+        "12": "GND",
+        "20": "GND",
+        "22": "GND",
+        "6": "R2_RXEN",
+        "7": "GND",
+        "9": "3V3_R2",
+        "13": "R2_IRQ",
+        "14": "R2_BUSY",
+        "15": "R2_RST",
+        "16": "SPI_MISO",
+        "17": "SPI_MOSI",
+        "18": "SPI_CLK",
+        "19": "R2_NSS"
+      },
+      "mpn": "E22-900M22S",
+      "dnp": false,
+      "notes": "Pad21 ANT unconnected on carrier; use module coax; pad8 DIO2 unused"
+    },
+    {
+      "ref": "U3",
+      "value": "TPS7A2033PDBVR",
+      "footprint": "Spectre:SOT-23-5",
+      "x": 10,
+      "y": 47,
+      "angle": 0,
+      "pins": {
+        "1": "5V_FUSED",
+        "2": "GND",
+        "3": "5V_FUSED",
+        "5": "3V3_AUX"
+      },
+      "mpn": "TPS7A2033PDBVR",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "F1",
+      "value": "0.25A PTC",
+      "footprint": "Spectre:Fuse_1206_3216Metric",
+      "x": 8,
+      "y": 57,
+      "angle": 0,
+      "pins": {
+        "1": "5V_HOST",
+        "2": "5V_FUSED"
+      },
+      "mpn": "MF-NSMF025/30X-2",
+      "dnp": false,
+      "notes": "Prototype HAT load budget 150mA; verify hold-current derating"
+    },
+    {
+      "ref": "C1",
+      "value": "4.7uF",
+      "footprint": "Spectre:C_0805_2012Metric",
+      "x": 5,
+      "y": 47,
+      "angle": 0,
+      "pins": {
+        "1": "5V_FUSED",
+        "2": "GND"
+      },
+      "mpn": "GENERIC_X7R_4.7uF_10V",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "C2",
+      "value": "4.7uF",
+      "footprint": "Spectre:C_0805_2012Metric",
+      "x": 15,
+      "y": 47,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_AUX",
+        "2": "GND"
+      },
+      "mpn": "GENERIC_X7R_4.7uF_10V",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "C3",
+      "value": "100nF",
+      "footprint": "Spectre:C_0603_1608Metric",
+      "x": 10,
+      "y": 41,
+      "angle": 0,
+      "pins": {
+        "1": "5V_FUSED",
+        "2": "GND"
+      },
+      "mpn": "GENERIC_X7R_100nF_10V",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R1",
+      "value": "33R",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 24,
+      "y": 55,
+      "angle": 0,
+      "pins": {
+        "1": "SPI_CLK_P4",
+        "2": "SPI_CLK"
+      },
+      "mpn": "GENERIC_0603_33R",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R2",
+      "value": "33R",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 31,
+      "y": 55,
+      "angle": 0,
+      "pins": {
+        "1": "SPI_MOSI_P4",
+        "2": "SPI_MOSI"
+      },
+      "mpn": "GENERIC_0603_33R",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R7",
+      "value": "0R",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 27,
+      "y": 34,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_AUX",
+        "2": "3V3_R1"
+      },
+      "mpn": "GENERIC_0603_0R",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "C4",
+      "value": "10uF",
+      "footprint": "Spectre:C_0805_2012Metric",
+      "x": 29,
+      "y": 18,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_R1",
+        "2": "GND"
+      },
+      "mpn": "GENERIC_X7R_10uF_10V",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "C5",
+      "value": "100nF",
+      "footprint": "Spectre:C_0603_1608Metric",
+      "x": 28,
+      "y": 13,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_R1",
+        "2": "GND"
+      },
+      "mpn": "GENERIC_X7R_100nF_10V",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R8",
+      "value": "10k",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 29,
+      "y": 24,
+      "angle": 90,
+      "pins": {
+        "1": "3V3_R1",
+        "2": "R1_RXEN"
+      },
+      "mpn": "GENERIC_0603_10k",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R9",
+      "value": "10k",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 7,
+      "y": 24,
+      "angle": 90,
+      "pins": {
+        "1": "3V3_R1",
+        "2": "R1_NSS"
+      },
+      "mpn": "GENERIC_0603_10k",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R10",
+      "value": "10k",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 7,
+      "y": 15,
+      "angle": 90,
+      "pins": {
+        "1": "3V3_R1",
+        "2": "R1_RST"
+      },
+      "mpn": "GENERIC_0603_10k",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R11",
+      "value": "0R",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 57,
+      "y": 34,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_AUX",
+        "2": "3V3_R2"
+      },
+      "mpn": "GENERIC_0603_0R",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "C6",
+      "value": "10uF",
+      "footprint": "Spectre:C_0805_2012Metric",
+      "x": 59,
+      "y": 18,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_R2",
+        "2": "GND"
+      },
+      "mpn": "GENERIC_X7R_10uF_10V",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "C7",
+      "value": "100nF",
+      "footprint": "Spectre:C_0603_1608Metric",
+      "x": 58,
+      "y": 13,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_R2",
+        "2": "GND"
+      },
+      "mpn": "GENERIC_X7R_100nF_10V",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R12",
+      "value": "10k",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 59,
+      "y": 24,
+      "angle": 90,
+      "pins": {
+        "1": "3V3_R2",
+        "2": "R2_RXEN"
+      },
+      "mpn": "GENERIC_0603_10k",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R13",
+      "value": "10k",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 37,
+      "y": 24,
+      "angle": 90,
+      "pins": {
+        "1": "3V3_R2",
+        "2": "R2_NSS"
+      },
+      "mpn": "GENERIC_0603_10k",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R14",
+      "value": "10k",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 37,
+      "y": 15,
+      "angle": 90,
+      "pins": {
+        "1": "3V3_R2",
+        "2": "R2_RST"
+      },
+      "mpn": "GENERIC_0603_10k",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "R20",
+      "value": "0R",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 69,
+      "y": 39,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_AUX",
+        "2": "3V3_GNSS"
+      },
+      "mpn": "GENERIC_0603_0R",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "C10",
+      "value": "10uF",
+      "footprint": "Spectre:C_0805_2012Metric",
+      "x": 75,
+      "y": 39,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_GNSS",
+        "2": "GND"
+      },
+      "mpn": "GENERIC_X7R_10uF_10V",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "J2",
+      "value": "GNSS 3V3 UART PPS",
+      "footprint": "Spectre:Molex_PicoBlade_53047-0510_1x05_P1.25mm_Vertical",
+      "x": 80,
+      "y": 44,
+      "angle": 0,
+      "pins": {
+        "1": "GND",
+        "2": "3V3_GNSS",
+        "3": "GNSS_TX_P4",
+        "4": "GNSS_RX_P4",
+        "5": "GNSS_PPS"
+      },
+      "mpn": "53047-0510",
+      "dnp": false,
+      "notes": "Mating 51021-0500; wire to breakout pads GND,3V3,RX,TX,PPS"
+    },
+    {
+      "ref": "J3",
+      "value": "EXP UART SIGNAL ONLY",
+      "footprint": "Spectre:Molex_PicoBlade_53047-0610_1x06_P1.25mm_Vertical",
+      "x": 57,
+      "y": 55,
+      "angle": 0,
+      "pins": {
+        "1": "GND",
+        "3": "EXP_TX_P4",
+        "4": "EXP_RX_P4",
+        "6": "GND"
+      },
+      "mpn": "53047-0610",
+      "dnp": false,
+      "notes": "Mating 51021-0600; pins2,5 NC; externally powered coprocessor, common ground"
+    },
+    {
+      "ref": "J4",
+      "value": "EXP I2C 3V3",
+      "footprint": "Spectre:Molex_PicoBlade_53047-0410_1x04_P1.25mm_Vertical",
+      "x": 75,
+      "y": 58,
+      "angle": 0,
+      "pins": {
+        "1": "GND",
+        "2": "3V3_AUX",
+        "3": "EXP_SDA",
+        "4": "EXP_SCL"
+      },
+      "mpn": "53047-0410",
+      "dnp": false,
+      "notes": "Mating 51021-0400; custom pinout, NOT Qwiic; aggregate rail limit remains 150mA"
+    },
+    {
+      "ref": "R21",
+      "value": "4.7k",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 80,
+      "y": 64,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_AUX",
+        "2": "EXP_SDA"
+      },
+      "mpn": "GENERIC_0603_4.7k",
+      "dnp": true,
+      "notes": ""
+    },
+    {
+      "ref": "R22",
+      "value": "4.7k",
+      "footprint": "Spectre:R_0603_1608Metric",
+      "x": 87,
+      "y": 64,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_AUX",
+        "2": "EXP_SCL"
+      },
+      "mpn": "GENERIC_0603_4.7k",
+      "dnp": true,
+      "notes": ""
+    },
+    {
+      "ref": "H1",
+      "value": "M2.5 / 3.0mm NPTH",
+      "footprint": "Spectre:MountingHole_3mm",
+      "x": 8.5,
+      "y": 68.5,
+      "angle": 0,
+      "pins": {},
+      "mpn": "",
+      "dnp": false,
+      "notes": "H1-H4 mate published Waveshare pattern; other holes support extended carrier"
+    },
+    {
+      "ref": "H2",
+      "value": "M2.5 / 3.0mm NPTH",
+      "footprint": "Spectre:MountingHole_3mm",
+      "x": 66.5,
+      "y": 68.5,
+      "angle": 0,
+      "pins": {},
+      "mpn": "",
+      "dnp": false,
+      "notes": "H1-H4 mate published Waveshare pattern; other holes support extended carrier"
+    },
+    {
+      "ref": "H3",
+      "value": "M2.5 / 3.0mm NPTH",
+      "footprint": "Spectre:MountingHole_3mm",
+      "x": 8.5,
+      "y": 117.5,
+      "angle": 0,
+      "pins": {},
+      "mpn": "",
+      "dnp": false,
+      "notes": "H1-H4 mate published Waveshare pattern; other holes support extended carrier"
+    },
+    {
+      "ref": "H4",
+      "value": "M2.5 / 3.0mm NPTH",
+      "footprint": "Spectre:MountingHole_3mm",
+      "x": 66.5,
+      "y": 117.5,
+      "angle": 0,
+      "pins": {},
+      "mpn": "",
+      "dnp": false,
+      "notes": "H1-H4 mate published Waveshare pattern; other holes support extended carrier"
+    },
+    {
+      "ref": "H5",
+      "value": "M2.5 / 3.0mm NPTH",
+      "footprint": "Spectre:MountingHole_3mm",
+      "x": 4,
+      "y": 4,
+      "angle": 0,
+      "pins": {},
+      "mpn": "",
+      "dnp": false,
+      "notes": "H1-H4 mate published Waveshare pattern; other holes support extended carrier"
+    },
+    {
+      "ref": "H6",
+      "value": "M2.5 / 3.0mm NPTH",
+      "footprint": "Spectre:MountingHole_3mm",
+      "x": 208,
+      "y": 4,
+      "angle": 0,
+      "pins": {},
+      "mpn": "",
+      "dnp": false,
+      "notes": "H1-H4 mate published Waveshare pattern; other holes support extended carrier"
+    },
+    {
+      "ref": "H7",
+      "value": "M2.5 / 3.0mm NPTH",
+      "footprint": "Spectre:MountingHole_3mm",
+      "x": 208,
+      "y": 124,
+      "angle": 0,
+      "pins": {},
+      "mpn": "",
+      "dnp": false,
+      "notes": "H1-H4 mate published Waveshare pattern; other holes support extended carrier"
+    },
+    {
+      "ref": "H8",
+      "value": "M2.5 / 3.0mm NPTH",
+      "footprint": "Spectre:MountingHole_3mm",
+      "x": 98,
+      "y": 124,
+      "angle": 0,
+      "pins": {},
+      "mpn": "",
+      "dnp": false,
+      "notes": "H1-H4 mate published Waveshare pattern; other holes support extended carrier"
+    },
+    {
+      "ref": "TP1",
+      "value": "5V_FUSED",
+      "footprint": "Spectre:TestPoint_Pad_D1.5mm",
+      "x": 3,
+      "y": 53,
+      "angle": 0,
+      "pins": {
+        "1": "5V_FUSED"
+      },
+      "mpn": "",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "TP2",
+      "value": "3V3_AUX",
+      "footprint": "Spectre:TestPoint_Pad_D1.5mm",
+      "x": 18,
+      "y": 43,
+      "angle": 0,
+      "pins": {
+        "1": "3V3_AUX"
+      },
+      "mpn": "",
+      "dnp": false,
+      "notes": ""
+    },
+    {
+      "ref": "TP3",
+      "value": "GND",
+      "footprint": "Spectre:TestPoint_Pad_D1.5mm",
+      "x": 3,
+      "y": 39,
+      "angle": 0,
+      "pins": {
+        "1": "GND"
+      },
+      "mpn": "",
+      "dnp": false,
+      "notes": ""
+    }
+  ],
+  "bays": [
+    [
+      "GNSS GPS-18037",
+      75,
+      5,
+      50,
+      35,
+      "populated via J2"
+    ],
+    [
+      "LoRa 3 pod",
+      133,
+      5,
+      27,
+      29,
+      "future"
+    ],
+    [
+      "nRF24 pod",
+      166,
+      5,
+      37,
+      29,
+      "future"
+    ],
+    [
+      "CC1101 433",
+      96,
+      42,
+      30,
+      30,
+      "future"
+    ],
+    [
+      "CC1101 915",
+      130,
+      42,
+      30,
+      30,
+      "future"
+    ],
+    [
+      "C5 board bay",
+      175,
+      38,
+      32,
+      85,
+      "future"
+    ],
+    [
+      "Radio hub MCU",
+      96,
+      77,
+      30,
+      45,
+      "future"
+    ],
+    [
+      "HF NFC bay",
+      130,
+      73,
+      42,
+      55,
+      "future"
+    ]
+  ],
+  "nets": [
+    "5V_HOST",
+    "GND",
+    "R1_NSS",
+    "SPI_MISO",
+    "SPI_MOSI_P4",
+    "SPI_CLK_P4",
+    "R1_BUSY",
+    "R1_RST",
+    "R1_IRQ",
+    "EXP_TX_P4",
+    "EXP_SCL",
+    "EXP_RX_P4",
+    "EXP_SDA",
+    "R2_BUSY",
+    "R2_RST",
+    "R2_NSS",
+    "GNSS_PPS",
+    "GNSS_TX_P4",
+    "R2_IRQ",
+    "GNSS_RX_P4",
+    "R1_RXEN",
+    "3V3_R1",
+    "SPI_MOSI",
+    "SPI_CLK",
+    "R2_RXEN",
+    "3V3_R2",
+    "5V_FUSED",
+    "3V3_AUX",
+    "3V3_GNSS"
+  ],
+  "cutouts": [
+    [
+      70,
+      65,
+      22,
+      58
+    ],
+    [
+      12,
+      77,
+      50,
+      46
+    ]
+  ],
+  "status": "engineering_review"
+}

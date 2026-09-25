@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "profile": "spectre_hat_a1",
+  "status": "proposed_not_fabrication_released",
+  "mainboard": "Waveshare ESP32-P4-Module-DEV-KIT",
+  "logic_voltage": 3.3,
+  "connector_numbering": "P6 schematic electrical pin numbers; physical orientation not yet verified",
+  "nets": [
+    {
+      "name": "SPI_SCLK",
+      "gpio": 20,
+      "p6_pin": 14,
+      "direction_at_p4": "out"
+    },
+    {
+      "name": "SPI_MOSI",
+      "gpio": 21,
+      "p6_pin": 12,
+      "direction_at_p4": "out"
+    },
+    {
+      "name": "SPI_MISO",
+      "gpio": 22,
+      "p6_pin": 11,
+      "direction_at_p4": "in"
+    },
+    {
+      "name": "LORA1_NSS",
+      "gpio": 23,
+      "p6_pin": 8,
+      "direction_at_p4": "out"
+    },
+    {
+      "name": "LORA1_DIO1",
+      "gpio": 4,
+      "p6_pin": 17,
+      "direction_at_p4": "in"
+    },
+    {
+      "name": "LORA1_BUSY",
+      "gpio": 5,
+      "p6_pin": 15,
+      "direction_at_p4": "in"
+    },
+    {
+      "name": "LORA1_NRST",
+      "gpio": 6,
+      "p6_pin": 16,
+      "direction_at_p4": "out"
+    },
+    {
+      "name": "LORA2_NSS",
+      "gpio": 26,
+      "p6_pin": 32,
+      "direction_at_p4": "out"
+    },
+    {
+      "name": "LORA2_DIO1",
+      "gpio": 27,
+      "p6_pin": 37,
+      "direction_at_p4": "in"
+    },
+    {
+      "name": "LORA2_BUSY",
+      "gpio": 32,
+      "p6_pin": 25,
+      "direction_at_p4": "in"
+    },
+    {
+      "name": "LORA2_NRST",
+      "gpio": 33,
+      "p6_pin": 30,
+      "direction_at_p4": "out"
+    },
+    {
+      "name": "GNSS_TX",
+      "gpio": 46,
+      "p6_pin": 35,
+      "direction_at_p4": "out"
+    },
+    {
+      "name": "GNSS_RX",
+      "gpio": 47,
+      "p6_pin": 38,
+      "direction_at_p4": "in"
+    },
+    {
+      "name": "GNSS_PPS",
+      "gpio": 48,
+      "p6_pin": 34,
+      "direction_at_p4": "in"
+    }
+  ],
+  "reserved_gpios": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8,
+    24,
+    25,
+    36,
+    37,
+    38,
+    45,
+    53,
+    54
+  ],
+  "keyboard_fitted": false,
+  "notes": [
+    "SPI signals are shared by two independent radio devices",
+    "GNSS_TX means P4 TX to GNSS RX",
+    "No firmware initialization is performed by the header"
+  ]
+}

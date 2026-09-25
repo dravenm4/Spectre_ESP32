@@ -1,0 +1,8 @@
+menu "SPECTRE bring-up"
+    config SPECTRE_SD_TEST
+        bool "Test onboard SD (only after confirming carrier schematic)"
+        default n
+        help
+            Enables LDO4 and GPIO45 active-low SD power. Never formats.
+            Creates one uniquely named probe file and removes it on success.
+endmenu

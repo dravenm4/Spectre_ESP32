@@ -1,0 +1,3 @@
+(fp_lib_table
+ (lib (name "Spectre")(type "KiCad")(uri "${KIPRJMOD}/Spectre.pretty")(options "")(descr "Local board footprints"))
+)

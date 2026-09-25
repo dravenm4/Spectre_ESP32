@@ -1,0 +1,22 @@
+#pragma once
+/* HAT A2 electrical contract. Not a driver or flashable firmware image. */
+#define SPECTRE_SPI_SCLK 20
+#define SPECTRE_SPI_MOSI 21
+#define SPECTRE_SPI_MISO 22
+#define SPECTRE_R1_NSS 23
+#define SPECTRE_R1_DIO1 4
+#define SPECTRE_R1_BUSY 5
+#define SPECTRE_R1_RESET 6
+#define SPECTRE_R2_NSS 26
+#define SPECTRE_R2_DIO1 27
+#define SPECTRE_R2_BUSY 32
+#define SPECTRE_R2_RESET 33
+#define SPECTRE_GNSS_TX 46
+#define SPECTRE_GNSS_RX 47
+#define SPECTRE_GNSS_PPS 48
+#define SPECTRE_EXP_UART_TX 3
+#define SPECTRE_EXP_UART_RX 2
+#define SPECTRE_EXP_I2C_SDA 0
+#define SPECTRE_EXP_I2C_SCL 1
+#define SPECTRE_PHYSICAL_KEYBOARD 0
+#define SPECTRE_AUX_CONTINUOUS_BUDGET_MA 150

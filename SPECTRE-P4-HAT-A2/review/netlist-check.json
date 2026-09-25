@@ -1,0 +1,7 @@
+{
+  "connected_pin_net_comparisons": 132,
+  "schematic_equals_pcb": true,
+  "pcb_equals_design_json": true,
+  "physical_hardware_tested": false,
+  "erc_run": false
+}
